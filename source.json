@@ -1,15 +1,19 @@
 {
-  "article": "https://clashverge.me/free-node/free-ssr-subscribe-2026-11-30.htm",
+  "article": "https://clashverge.me/free-node/2026-12-1-node-share-links.htm",
   "v2ray": [
-    "https://node.clashverge.me/uploads/2026/11/0-20261130.txt",
-    "https://node.clashverge.me/uploads/2026/11/2-20261130.txt",
-    "https://node.clashverge.me/uploads/2026/11/4-20261130.txt"
+    "https://node.clashverge.me/uploads/2026/12/1-20261201.txt",
+    "https://node.clashverge.me/uploads/2026/12/2-20261201.txt",
+    "https://node.clashverge.me/uploads/2026/12/3-20261201.txt",
+    "https://node.clashverge.me/uploads/2026/12/4-20261201.txt"
   ],
   "clash": [
-    "https://node.clashverge.me/uploads/2026/11/0-20261130.yaml",
-    "https://node.clashverge.me/uploads/2026/11/2-20261130.yaml"
+    "https://node.clashverge.me/uploads/2026/12/0-20261201.yaml",
+    "https://node.clashverge.me/uploads/2026/12/1-20261201.yaml",
+    "https://node.clashverge.me/uploads/2026/12/2-20261201.yaml",
+    "https://node.clashverge.me/uploads/2026/12/3-20261201.yaml",
+    "https://node.clashverge.me/uploads/2026/12/4-20261201.yaml"
   ],
   "singbox": [
-    "https://node.clashverge.me/uploads/2026/11/20261130.json"
+    "https://node.clashverge.me/uploads/2026/12/20261201.json"
   ]
 }
