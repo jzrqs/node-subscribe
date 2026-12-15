@@ -1,17 +1,15 @@
 {
-  "article": "https://clashverge.me/free-node/2026-12-15-shadowrocket-node.htm",
+  "article": "https://clashverge.me/free-node/clash-node-daily-updates-2026-12-16.htm",
   "v2ray": [
-    "https://node.clashverge.me/uploads/2026/12/2-20261215.txt",
-    "https://node.clashverge.me/uploads/2026/12/3-20261215.txt",
-    "https://node.clashverge.me/uploads/2026/12/4-20261215.txt"
+    "https://node.clashverge.me/uploads/2026/12/1-20261216.txt",
+    "https://node.clashverge.me/uploads/2026/12/2-20261216.txt",
+    "https://node.clashverge.me/uploads/2026/12/3-20261216.txt"
   ],
   "clash": [
-    "https://node.clashverge.me/uploads/2026/12/0-20261215.yaml",
-    "https://node.clashverge.me/uploads/2026/12/2-20261215.yaml",
-    "https://node.clashverge.me/uploads/2026/12/3-20261215.yaml",
-    "https://node.clashverge.me/uploads/2026/12/4-20261215.yaml"
+    "https://node.clashverge.me/uploads/2026/12/0-20261216.yaml",
+    "https://node.clashverge.me/uploads/2026/12/4-20261216.yaml"
   ],
   "singbox": [
-    "https://node.clashverge.me/uploads/2026/12/20261215.json"
+    "https://node.clashverge.me/uploads/2026/12/20261216.json"
   ]
 }
