@@ -1,17 +1,14 @@
 {
-  "article": "https://clashverge.me/free-node/2026-12-19-free-high-speed-nodes.htm",
+  "article": "https://clashverge.me/free-node/node-share-2026-12-20.htm",
   "v2ray": [
-    "https://node.clashverge.me/uploads/2026/12/2-20261219.txt",
-    "https://node.clashverge.me/uploads/2026/12/4-20261219.txt"
+    "https://node.clashverge.me/uploads/2026/12/2-20261220.txt",
+    "https://node.clashverge.me/uploads/2026/12/4-20261220.txt"
   ],
   "clash": [
-    "https://node.clashverge.me/uploads/2026/12/0-20261219.yaml",
-    "https://node.clashverge.me/uploads/2026/12/1-20261219.yaml",
-    "https://node.clashverge.me/uploads/2026/12/2-20261219.yaml",
-    "https://node.clashverge.me/uploads/2026/12/3-20261219.yaml",
-    "https://node.clashverge.me/uploads/2026/12/4-20261219.yaml"
+    "https://node.clashverge.me/uploads/2026/12/0-20261220.yaml",
+    "https://node.clashverge.me/uploads/2026/12/1-20261220.yaml"
   ],
   "singbox": [
-    "https://node.clashverge.me/uploads/2026/12/20261219.json"
+    "https://node.clashverge.me/uploads/2026/12/20261220.json"
   ]
 }
